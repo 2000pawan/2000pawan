@@ -1,7 +1,17 @@
+<!-- ===================== ANIMATED HEADER ===================== -->
 <div align="center">
 
-# 👨‍💻 Pawan Yadav
-### AI Engineer · Noida, India
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Pawan%20Yadav&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Noida%2C%20India&descSize=20&descAlignY=58" alt="Pawan Yadav header" width="100%"/>
+
+<a href="https://github.com/2000pawan">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=700&height=50&lines=Hi+%F0%9F%91%8B+I'm+Pawan+Yadav;AI+Engineer+%7C+LLMs+%26+AI+Agents;Prompt-Driven+Tool+Calling+Researcher;Making+AI+accessible%2C+efficient+%26+deployable" alt="Typing animation" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=2000pawan&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+
+<br/><br/>
 
 <p>
   <a href="https://twitter.com/2000pawanyadav"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
@@ -11,15 +21,14 @@
   <a href="https://www.leetcode.com/2000pawan"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="mailto:yaduvanshi2000pawan@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://linktr.ee/2000yadav22"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree"/></a>
-  <a href="https://medium.com/@2000pawan">
-  <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://medium.com/@2000pawan"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://dev.to/2000pawan"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV"/></a>
   <a href="https://www.geeksforgeeks.org/profile/2000pawanyadav"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
 </p>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
 ## 🚀 About Me
 
@@ -28,7 +37,7 @@
 - 💬 Ask me about **Python, Machine Learning, Java, Deep Learning, SQL, C**
 - 📫 Reach me at **yaduvanshi2000pawan@gmail.com**
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
 ## 📄 Research Publication
 
@@ -48,7 +57,11 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 ✅ Reduce dependence on large proprietary models  
 ✅ Move us closer to practical, cost-efficient AI agents in resource-constrained environments
 
-📖 [**Read the Proceedings →**](https://www.aiscindia.co.in/wp-content/uploads/2026/06/ilovepdf_merged-4.pdf)
+<div align="center">
+
+<a href="https://www.aiscindia.co.in/wp-content/uploads/2026/06/ilovepdf_merged-4.pdf">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=F7B93E&center=true&vCenter=true&width=420&height=40&lines=%F0%9F%93%96+Read+the+Proceedings+%E2%86%92" alt="Read the Proceedings" />
+</a>
 
 ![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge)
 ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-0078D4?style=for-the-badge)
@@ -56,7 +69,9 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF6B35?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-DC143C?style=for-the-badge)
 
----
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
 ## 🖥️ Languages
 
@@ -68,8 +83,6 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" width="50" alt="HTML5" title="HTML5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" width="50" alt="CSS3" title="CSS3" />
 </p>
-
----
 
 ## 🤖 AI & Data Tools
 
@@ -85,8 +98,6 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="50" width="50" alt="Scikit-learn" title="Scikit-learn" /></a>
   <a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" height="50" width="50" alt="OpenCV" title="OpenCV" /></a>
 </p>
-
----
 
 ## 🧠 LLM & AI Frameworks
 
@@ -107,15 +118,11 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="35" alt="FastAPI" /></a>
 </p>
 
----
-
 ## 🗄️ Databases
 
 <p align="left">
   <img src="mysql.png" height="50" width="50" alt="MySQL" title="MySQL" />
 </p>
-
----
 
 ## 🛠️ Other Tools
 
@@ -126,12 +133,11 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <img src="power.jpg" height="50" width="50" alt="Power BI" title="Power BI" />
 </p>
 
----
 ## 🖥️ Platforms
 
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="35" alt="Linux" />
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" height="35" alt="iOS/macOS" />
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" height="35" alt="macOS" />
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" height="35" alt="Windows" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" height="35" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="35" alt="Docker" />
@@ -141,23 +147,30 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="35" alt="PyTorch" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
 ## 📊 GitHub Stats
-
 
 <div align="center">
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=2000pawan&theme=tokyonight&hide_border=true)
 
+<img src="https://github-readme-stats.vercel.app/api?username=2000pawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=2000pawan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
+
 </div>
 
----
-
+<!-- ===================== ANIMATED FOOTER ===================== -->
 <div align="center">
 
-*I strongly believe the future of AI is not just about bigger models — it's about making intelligence more accessible, efficient, and deployable in the real world.*
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=800&height=45&lines=The+future+of+AI+is+not+just+bigger+models;It's+about+making+intelligence+more+accessible%2C+efficient%2C+and+deployable" alt="Quote" />
 
 **#ArtificialIntelligence #LLM #AIAgents #ToolCalling #OpenSourceAI #PromptEngineering #GenerativeAI #MachineLearning #DeepLearning #AIResearch #AIEngineer**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer wave" width="100%"/>
 
 </div>
