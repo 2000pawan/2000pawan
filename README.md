@@ -1,10 +1,10 @@
 <!-- ===================== ANIMATED HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Pawan%20Yadav&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Noida%2C%20India&descSize=20&descAlignY=58" alt="Pawan Yadav header" width="100%"/>
+<img src="assets/space-hero.svg" width="100%" alt="Pawan Yadav - AI Engineer"/>
 
 <a href="https://github.com/2000pawan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=700&height=50&lines=Hi+%F0%9F%91%8B+I'm+Pawan+Yadav;AI+Engineer+%7C+LLMs+%26+AI+Agents;Prompt-Driven+Tool+Calling+Researcher;Making+AI+accessible%2C+efficient+%26+deployable" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=700&height=50&lines=Hi+%F0%9F%91%8B+I'm+Pawan+Yadav;AI+Engineer+%7C+LLMs+%26+AI+Agents;Prompt-Driven+Tool+Calling+Researcher" alt="Typing animation" />
 </a>
 
 <br/>
@@ -28,18 +28,26 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
 
-## 🚀 About Me
+<div align="center">
+
+<img src="assets/space-about.svg" width="100%" alt="🚀 About Me"/>
+
+</div>
 
 - 🌱 Currently learning **Artificial Intelligence**
 - 🔬 Passionate about **LLMs · AI Agents · Tool Calling · Generative AI**
 - 💬 Ask me about **Python, Machine Learning, Java, Deep Learning, SQL, C**
 - 📫 Reach me at **yaduvanshi2000pawan@gmail.com**
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
 
-## 📄 Research Publication
+<div align="center">
+
+<img src="assets/space-research.svg" width="100%" alt="📄 Research Publication"/>
+
+</div>
 
 > **Prompt-Driven Tool-Calling for Lightweight Open Source LLMs**
 
@@ -71,9 +79,19 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
 
-## 🖥️ Languages
+<div align="center">
+
+<img src="assets/space-marquee.svg" width="100%" alt="Tech stack"/>
+
+</div>
+
+<div align="center">
+
+<img src="assets/space-languages.svg" width="100%" alt="🖥️ Languages"/>
+
+</div>
 
 <p align="left">
   <img src="c.jpg" height="50" width="50" alt="C" title="C" />
@@ -84,7 +102,13 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" width="50" alt="CSS3" title="CSS3" />
 </p>
 
-## 🤖 AI & Data Tools
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
+
+<div align="center">
+
+<img src="assets/space-aidata.svg" width="100%" alt="🤖 AI & Data Tools"/>
+
+</div>
 
 <p align="left">
   <img src="numpy.png" height="50" width="50" alt="NumPy" title="NumPy" />
@@ -99,7 +123,13 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" height="50" width="50" alt="OpenCV" title="OpenCV" /></a>
 </p>
 
-## 🧠 LLM & AI Frameworks
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
+
+<div align="center">
+
+<img src="assets/space-frameworks.svg" width="100%" alt="🧠 LLM & AI Frameworks"/>
+
+</div>
 
 <p align="left">
   <a href="https://www.langchain.com/" target="_blank"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="35" alt="LangChain" /></a>
@@ -118,13 +148,25 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="35" alt="FastAPI" /></a>
 </p>
 
-## 🗄️ Databases
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
+
+<div align="center">
+
+<img src="assets/space-databases.svg" width="100%" alt="🗄️ Databases"/>
+
+</div>
 
 <p align="left">
   <img src="mysql.png" height="50" width="50" alt="MySQL" title="MySQL" />
 </p>
 
-## 🛠️ Other Tools
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
+
+<div align="center">
+
+<img src="assets/space-tools.svg" width="100%" alt="🛠️ Other Tools"/>
+
+</div>
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" width="50" alt="Git" title="Git" />
@@ -133,7 +175,13 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <img src="power.jpg" height="50" width="50" alt="Power BI" title="Power BI" />
 </p>
 
-## 🖥️ Platforms
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
+
+<div align="center">
+
+<img src="assets/space-platforms.svg" width="100%" alt="🖥️ Platforms"/>
+
+</div>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="35" alt="Linux" />
@@ -147,9 +195,13 @@ This research explores a **prompt-driven tool-calling framework** that enables l
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="35" alt="PyTorch" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<img src="assets/space-divider.svg" width="100%" alt="divider"/>
 
-## 📊 GitHub Stats
+<div align="center">
+
+<img src="assets/space-stats.svg" width="100%" alt="📊 GitHub Stats"/>
+
+</div>
 
 <div align="center">
 
@@ -165,9 +217,7 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 <!-- ===================== ANIMATED FOOTER ===================== -->
 <div align="center">
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=800&height=45&lines=The+future+of+AI+is+not+just+bigger+models;It's+about+making+intelligence+more+accessible%2C+efficient%2C+and+deployable" alt="Quote" />
+<img src="assets/space-footer.svg" width="100%" alt="The future of AI"/>
 
 **#ArtificialIntelligence #LLM #AIAgents #ToolCalling #OpenSourceAI #PromptEngineering #GenerativeAI #MachineLearning #DeepLearning #AIResearch #AIEngineer**
 
