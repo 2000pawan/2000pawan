@@ -207,8 +207,17 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=2000pawan&theme=tokyonight&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api?username=2000pawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+<img
+  src="https://github-stats-extended.vercel.app/api?username=2000pawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+  height="170"
+  alt="GitHub Stats"
+/>
+
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true"
+  height="170"
+  alt="Top Languages"
+/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=2000pawan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
 
