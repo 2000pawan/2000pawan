@@ -201,23 +201,20 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 
 <img src="assets/space-stats.svg" width="100%" alt="📊 GitHub Stats"/>
 
-</div>
 
-<div align="center">
+
+
+ <div align="center">
+
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=2000pawan&theme=tokyonight&hide_border=true)
+<div style="display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap;">
 
-<img
-  src="https://github-stats-extended.vercel.app/api?username=2000pawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-  height="170"
-  alt="GitHub Stats"
-/>
+<img src="https://github-stats-extended.vercel.app/api?username=2000pawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" alt="GitHub Stats" />
 
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true"
-  height="170"
-  alt="Top Languages"
-/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true" width="400" alt="Top Languages" />
+
+</div>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=2000pawan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
 
