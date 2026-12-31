@@ -212,7 +212,7 @@ This research explores a **prompt-driven tool-calling framework** that enables l
 
 <img src="https://github-stats-extended.vercel.app/api?username=2000pawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" alt="GitHub Stats" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true" width="200" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2000pawan&layout=compact&theme=tokyonight&hide_border=true" width="350" alt="Top Languages" />
 
 </div>
 
